@@ -1,15 +1,40 @@
 {
-	"required": true,
-	"minVersion": "0.8",
-	"package": "io.github.phoenixvx.fixedsaving.mixin",
-	"compatibilityLevel": "JAVA_8",
-	"mixins": [
-	],
-	"client": [
-	],
-	"server": [
-	],
-	"injectors": {
-		"defaultRequire": 1
+  "required": true,
+  "minVersion": "0.8",
+  "package": "io.github.phoenixvx.fixedsaving.mixin",
+  "plugin": "io.github.phoenixvx.fixedsaving.mixin.ClassicSavingMixinPlugin",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": [
+    "MinecraftMixin",
+    "client.gui.screen.GameMenuScreenMixin",
+    "client.gui.screen.level.EnterLevelNameScreenMixin",
+    "client.gui.screen.level.LoadLevelScreenMixin",
+    "item.ArrowMixin",
+    "item.ItemMixin",
+    "item.SignMixin",
+    "level.BlockMapMixin",
+    "level.BlockMapMixin$SlotMixin",
+    "level.LevelMixin",
+    "mob.CreeperAIMixin",
+    "mob.CreeperMixin",
+    "mob.HumanoidMobMixin",
+    "mob.MobMixin",
+    "mob.PigMixin",
+    "mob.QuadrupedMobMixin",
+    "mob.SkeletonMixin",
+    "mob.ZombieMixin",
+    "mob.ai.AIMixin",
+    "mob.ai.BasicAIMixin",
+    "mob.ai.BasicAttackAIMixin",
+    "player.InventoryMixin",
+    "player.PlayerInputAIMixin",
+    "player.PlayerMixin"
+  ],
+  "client": [
+  ],
+  "server": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
 	}
 }

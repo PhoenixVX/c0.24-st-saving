@@ -18,6 +18,15 @@ repositories {
 	// for more information about repositories.
 }
 
+loom {
+	runs {
+		client {
+			vmArgs "-Dsun.io.serialization.extendedDebugInfo=true"
+			client()
+		}
+	}
+}
+
 dependencies {
 	minecraft "com.mojang:minecraft:${project.minecraft_version}"
 	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
